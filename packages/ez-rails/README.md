@@ -5,7 +5,7 @@ Zero-dependency TypeScript SDK and read-only MCP (Model Context Protocol) server
 - **Docs & Stateless Live Demo (no login):** https://huggian.com/ez-rails/#demo
 - **Free Sandbox API Key (`ezr_test_*`):** https://huggian.com/rails/signup
 - **OpenAPI 3.1 Spec:** https://huggian.com/ez-rails/docs/openapi.json
-- **Source & Issues:** https://github.com/arielonoriaga/huggian-apis
+- **Source & Issues:** https://github.com/huggian/huggian-apis
 
 ## Install
 

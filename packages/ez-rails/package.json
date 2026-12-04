@@ -27,7 +27,7 @@
   "homepage": "https://huggian.com/ez-rails/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/arielonoriaga/huggian-apis.git",
+    "url": "git+https://github.com/huggian/huggian-apis.git",
     "directory": "packages/ez-rails"
   },
   "license": "MIT",

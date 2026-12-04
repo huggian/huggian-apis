@@ -5,7 +5,7 @@ Zero-dependency TypeScript SDK and read-only MCP (Model Context Protocol) server
 - **Docs & Live Demo:** https://huggian.com/ez-catalog/
 - **Free No-Card API Key:** https://huggian.com/catalog/signup
 - **OpenAPI 3.1 Spec:** https://huggian.com/ez-catalog/docs/openapi.json
-- **Source & Issues:** https://github.com/arielonoriaga/huggian-apis
+- **Source & Issues:** https://github.com/huggian/huggian-apis
 
 ## Install
 
