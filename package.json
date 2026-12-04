@@ -1,0 +1,8 @@
+{
+  "name": "huggian-apis",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "test": "bun test"
+  }
+}
