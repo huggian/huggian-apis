@@ -1,7 +1,7 @@
 {
   "name": "@huggian/ez-rails",
-  "version": "0.1.1",
-  "description": "Zero-dependency TypeScript SDK and MCP server for EZ Rails (Argentina Mercado Pago/bank transfer reconciliation, CBU/CVU inspection & ARCA electronic invoicing API).",
+  "version": "0.1.2",
+  "description": "Open-source ARCA / AFIP electronic invoicing (no SOAP XML), Mercado Pago & bank transfer reconciliation, CBU/CVU validation & HMAC webhooks TypeScript SDK and MCP server.",
   "type": "module",
   "main": "./src/index.ts",
   "exports": {
@@ -12,17 +12,31 @@
     "ez-rails-mcp": "bin/ez-rails-mcp.js"
   },
   "keywords": [
-    "arca",
     "afip",
-    "mercado-pago",
+    "afip-sdk",
+    "arca",
+    "arca-sdk",
     "argentina",
     "cbu",
     "cvu",
+    "factura-electronica",
+    "facturacion-afip",
+    "facturacion-arca",
+    "facturacion-electronica",
+    "huggian",
+    "mcp",
+    "mcp-server",
+    "mercado-pago",
+    "open-afip-sdk",
+    "open-arca-sdk",
+    "open-source-sdk",
     "payments",
     "reconciliation",
+    "rest-api",
+    "typescript-sdk",
     "webhooks",
-    "mcp",
-    "huggian"
+    "wsaa",
+    "wsfe"
   ],
   "homepage": "https://huggian.com/ez-rails/",
   "repository": {
