@@ -3,7 +3,7 @@ import { spawnSync } from 'node:child_process';
 import { join } from 'node:path';
 import { EzCatalogClient, EzCatalogError } from './index';
 
-describe('@huggian/ez-catalog SDK', () => {
+describe('ez-catalog SDK', () => {
   test('sends X-Api-Key header and calls /v1/products/barcode/{ean}', async () => {
     let seenUrl = '';
     let seenKey = '';
@@ -31,7 +31,7 @@ describe('@huggian/ez-catalog SDK', () => {
   });
 
   test('stdio MCP server responds cleanly to initialize and tools/list', () => {
-    const bin = join(import.meta.dir, '../bin/ez-catalog-mcp.mjs');
+    const bin = join(import.meta.dir, '../bin/ez-catalog-mcp.js');
     const input =
       JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'initialize', params: { protocolVersion: '2024-11-05' } }) +
       '\n' +

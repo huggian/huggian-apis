@@ -4,8 +4,8 @@ Zero-dependency TypeScript SDKs and stdio **Model Context Protocol (MCP)** serve
 
 | Package | API | Docs & OpenAPI | Free API Key |
 | :--- | :--- | :--- | :--- |
-| **`@huggian/ez-catalog`** | **EZ Catalog** — Barcode lookup API (EAN-13, UPC-12, ISBN) fanning out across 87 sources with sub-ms cache | [Docs](https://huggian.com/ez-catalog/docs) · [OpenAPI JSON](https://huggian.com/ez-catalog/docs/openapi.json) | [Free key (no card)](https://huggian.com/catalog/signup) |
-| **`@huggian/ez-rails`** | **EZ Rails** — Argentina Mercado Pago & bank transfer reconciliation, CBU/CVU validation, signed HMAC webhooks & ARCA electronic invoicing | [Docs](https://huggian.com/ez-rails/docs) · [OpenAPI JSON](https://huggian.com/ez-rails/docs/openapi.json) | [Free sandbox key](https://huggian.com/rails/signup) |
+| **`ez-catalog`** | **EZ Catalog** — Barcode lookup API (EAN-13, UPC-12, ISBN) fanning out across 87 sources with sub-ms cache | [Docs](https://huggian.com/ez-catalog/docs) · [OpenAPI JSON](https://huggian.com/ez-catalog/docs/openapi.json) | [Free key (no card)](https://huggian.com/catalog/signup) |
+| **`ez-rails`** | **EZ Rails** — Argentina Mercado Pago & bank transfer reconciliation, CBU/CVU validation, signed HMAC webhooks & ARCA electronic invoicing | [Docs](https://huggian.com/ez-rails/docs) · [OpenAPI JSON](https://huggian.com/ez-rails/docs/openapi.json) | [Free sandbox key](https://huggian.com/rails/signup) |
 
 ---
 
@@ -51,12 +51,12 @@ All MCP tools are strictly read-only (`readOnlyHint: true`, `destructiveHint: fa
   "mcpServers": {
     "ez-catalog": {
       "command": "node",
-      "args": ["/path/to/huggian-apis/packages/ez-catalog/bin/ez-catalog-mcp.mjs"],
+      "args": ["/path/to/huggian-apis/packages/ez-catalog/bin/ez-catalog-mcp.js"],
       "env": { "EZ_CATALOG_API_KEY": "your-free-key" }
     },
     "ez-rails": {
       "command": "node",
-      "args": ["/path/to/huggian-apis/packages/ez-rails/bin/ez-rails-mcp.mjs"],
+      "args": ["/path/to/huggian-apis/packages/ez-rails/bin/ez-rails-mcp.js"],
       "env": { "EZ_RAILS_API_KEY": "ezr_test_your-sandbox-key" }
     }
   }

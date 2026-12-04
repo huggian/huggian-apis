@@ -4,7 +4,7 @@ import { spawnSync } from 'node:child_process';
 import { join } from 'node:path';
 import { EzRailsClient, verifyWebhookSignature } from './index';
 
-describe('@huggian/ez-rails SDK', () => {
+describe('ez-rails SDK', () => {
   test('sends X-API-Key, X-Source-App, and Idempotency-Key headers cleanly', async () => {
     let seenUrl = '';
     let seenHeaders: Record<string, string> = {};
@@ -34,7 +34,7 @@ describe('@huggian/ez-rails SDK', () => {
   });
 
   test('stdio MCP server responds cleanly to initialize and tools/list', () => {
-    const bin = join(import.meta.dir, '../bin/ez-rails-mcp.mjs');
+    const bin = join(import.meta.dir, '../bin/ez-rails-mcp.js');
     const input =
       JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'initialize', params: { protocolVersion: '2024-11-05' } }) +
       '\n' +

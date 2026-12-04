@@ -1,5 +1,5 @@
 {
-  "name": "@huggian/ez-catalog",
+  "name": "ez-catalog",
   "version": "0.1.0",
   "description": "Zero-dependency TypeScript SDK and MCP server for EZ Catalog (barcode lookup API for EAN-13, UPC-12 & ISBN across 87 sources).",
   "type": "module",
@@ -8,7 +8,8 @@
     ".": "./src/index.ts"
   },
   "bin": {
-    "ez-catalog-mcp": "./bin/ez-catalog-mcp.mjs"
+    "ez-catalog": "bin/ez-catalog-mcp.js",
+    "ez-catalog-mcp": "bin/ez-catalog-mcp.js"
   },
   "keywords": [
     "barcode",
@@ -26,11 +27,16 @@
   "homepage": "https://huggian.com/ez-catalog/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/arielonoriaga/huggian-apis.git",
+    "url": "git+https://github.com/arielonoriaga/huggian-apis.git",
     "directory": "packages/ez-catalog"
   },
   "license": "MIT",
   "engines": {
     "node": ">=20.0.0"
-  }
+  },
+  "files": [
+    "src/index.ts",
+    "bin/",
+    "README.md"
+  ]
 }

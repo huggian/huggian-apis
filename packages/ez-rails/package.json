@@ -1,5 +1,5 @@
 {
-  "name": "@huggian/ez-rails",
+  "name": "ez-rails",
   "version": "0.1.0",
   "description": "Zero-dependency TypeScript SDK and MCP server for EZ Rails (Argentina Mercado Pago/bank transfer reconciliation, CBU/CVU inspection & ARCA electronic invoicing API).",
   "type": "module",
@@ -8,7 +8,8 @@
     ".": "./src/index.ts"
   },
   "bin": {
-    "ez-rails-mcp": "./bin/ez-rails-mcp.mjs"
+    "ez-rails": "bin/ez-rails-mcp.js",
+    "ez-rails-mcp": "bin/ez-rails-mcp.js"
   },
   "keywords": [
     "arca",
@@ -26,11 +27,16 @@
   "homepage": "https://huggian.com/ez-rails/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/arielonoriaga/huggian-apis.git",
+    "url": "git+https://github.com/arielonoriaga/huggian-apis.git",
     "directory": "packages/ez-rails"
   },
   "license": "MIT",
   "engines": {
     "node": ">=20.0.0"
-  }
+  },
+  "files": [
+    "src/index.ts",
+    "bin/",
+    "README.md"
+  ]
 }
