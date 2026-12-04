@@ -4,8 +4,8 @@ Zero-dependency TypeScript SDKs and stdio **Model Context Protocol (MCP)** serve
 
 | Package | API | Docs & OpenAPI | Free API Key |
 | :--- | :--- | :--- | :--- |
-| **`ez-catalog`** | **EZ Catalog** — Barcode lookup API (EAN-13, UPC-12, ISBN) fanning out across 87 sources with sub-ms cache | [Docs](https://huggian.com/ez-catalog/docs) · [OpenAPI JSON](https://huggian.com/ez-catalog/docs/openapi.json) | [Free key (no card)](https://huggian.com/catalog/signup) |
-| **`ez-rails`** | **EZ Rails** — Argentina Mercado Pago & bank transfer reconciliation, CBU/CVU validation, signed HMAC webhooks & ARCA electronic invoicing | [Docs](https://huggian.com/ez-rails/docs) · [OpenAPI JSON](https://huggian.com/ez-rails/docs/openapi.json) | [Free sandbox key](https://huggian.com/rails/signup) |
+| **`@huggian/ez-catalog`** | **EZ Catalog** — Barcode lookup API (EAN-13, UPC-12, ISBN) fanning out across 87 sources with sub-ms cache | [Docs](https://huggian.com/ez-catalog/docs) · [OpenAPI JSON](https://huggian.com/ez-catalog/docs/openapi.json) | [Free key (no card)](https://huggian.com/catalog/signup) |
+| **`@huggian/ez-rails`** | **EZ Rails** — Argentina Mercado Pago & bank transfer reconciliation, CBU/CVU validation, signed HMAC webhooks & ARCA electronic invoicing | [Docs](https://huggian.com/ez-rails/docs) · [OpenAPI JSON](https://huggian.com/ez-rails/docs/openapi.json) | [Free sandbox key](https://huggian.com/rails/signup) |
 
 ---
 

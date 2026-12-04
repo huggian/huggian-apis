@@ -1,6 +1,6 @@
 {
-  "name": "ez-rails",
-  "version": "0.1.1",
+  "name": "@huggian/ez-rails",
+  "version": "0.1.0",
   "description": "Zero-dependency TypeScript SDK and MCP server for EZ Rails (Argentina Mercado Pago/bank transfer reconciliation, CBU/CVU inspection & ARCA electronic invoicing API).",
   "type": "module",
   "main": "./src/index.ts",

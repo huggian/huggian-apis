@@ -1,4 +1,4 @@
-# ez-rails
+# @huggian/ez-rails
 
 Zero-dependency TypeScript SDK and read-only MCP (Model Context Protocol) server for **Huggian EZ Rails** — an Argentina payments & fiscal REST API for Mercado Pago & bank transfer reconciliation, CBU/CVU validation, HMAC-SHA256 webhooks, and idempotent ARCA (ex AFIP) electronic invoicing.
 
@@ -10,13 +10,13 @@ Zero-dependency TypeScript SDK and read-only MCP (Model Context Protocol) server
 ## Install
 
 ```bash
-npm install ez-rails
+npm install @huggian/ez-rails
 ```
 
 ## TypeScript / JavaScript Usage
 
 ```ts
-import { EzRailsClient, verifyWebhookSignature } from "ez-rails";
+import { EzRailsClient, verifyWebhookSignature } from "@huggian/ez-rails";
 
 const client = new EzRailsClient({ apiKey: process.env.EZ_RAILS_API_KEY! });
 
@@ -32,7 +32,7 @@ const valid = verifyWebhookSignature(rawBody, signatureHeader, webhookSecret);
   "mcpServers": {
     "ez-rails": {
       "command": "npx",
-      "args": ["-y", "ez-rails"],
+      "args": ["-y", "@huggian/ez-rails"],
       "env": {
         "EZ_RAILS_API_KEY": "ezr_test_your_sandbox_key"
       }

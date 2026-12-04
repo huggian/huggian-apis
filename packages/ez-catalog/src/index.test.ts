@@ -3,7 +3,7 @@ import { spawnSync } from 'node:child_process';
 import { join } from 'node:path';
 import { EzCatalogClient, EzCatalogError } from './index';
 
-describe('ez-catalog SDK', () => {
+describe('@huggian/ez-catalog SDK', () => {
   test('sends X-Api-Key header and calls /v1/products/barcode/{ean}', async () => {
     let seenUrl = '';
     let seenKey = '';

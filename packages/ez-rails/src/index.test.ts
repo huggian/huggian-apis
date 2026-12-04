@@ -4,7 +4,7 @@ import { spawnSync } from 'node:child_process';
 import { join } from 'node:path';
 import { EzRailsClient, verifyWebhookSignature } from './index';
 
-describe('ez-rails SDK', () => {
+describe('@huggian/ez-rails SDK', () => {
   test('sends X-API-Key, X-Source-App, and Idempotency-Key headers cleanly', async () => {
     let seenUrl = '';
     let seenHeaders: Record<string, string> = {};
