@@ -1,0 +1,47 @@
+name: Publish to npm
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          registry-url: "https://registry.npmjs.org"
+
+      - uses: oven-sh/setup-bun@v2
+
+      - name: Run SDK & MCP tests
+        run: bun test
+
+      - name: Publish ez-catalog
+        working-directory: packages/ez-catalog
+        run: |
+          VER=$(node -p "require(\"./package.json\").version")
+          if npm view "ez-catalog@${VER}" version >/dev/null 2>&1; then
+            echo "ez-catalog@${VER} already published, skipping"
+          else
+            npm publish --provenance --access public
+          fi
+
+      - name: Publish ez-rails
+        working-directory: packages/ez-rails
+        run: |
+          VER=$(node -p "require(\"./package.json\").version")
+          if npm view "ez-rails@${VER}" version >/dev/null 2>&1; then
+            echo "ez-rails@${VER} already published, skipping"
+          else
+            npm publish --provenance --access public
+          fi
