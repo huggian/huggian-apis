@@ -1,6 +1,6 @@
 {
   "name": "@huggian/ez-catalog",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-dependency TypeScript SDK and MCP server for EZ Catalog (barcode lookup API for EAN-13, UPC-12 & ISBN across 87 sources).",
   "type": "module",
   "main": "./src/index.ts",
