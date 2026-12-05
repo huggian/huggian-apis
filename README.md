@@ -1,5 +1,7 @@
 # Huggian APIs — Official TypeScript SDKs & MCP Servers
 
+[![huggian/huggian-apis MCP server](https://glama.ai/mcp/servers/huggian/huggian-apis/badges/score.svg)](https://glama.ai/mcp/servers/huggian/huggian-apis)
+
 Zero-dependency TypeScript SDKs and stdio **Model Context Protocol (MCP)** servers for Huggian's production REST APIs:
 
 | Package | API | Docs & OpenAPI | Free API Key |
